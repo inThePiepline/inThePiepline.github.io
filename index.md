@@ -11,6 +11,7 @@ description: ""
 - [Game studio Website](https://litlivka.pages.dev/){:target="_blank" rel="noopener"}
 - [塊善](https://kai-zen.pages.dev/){:target="_blank" rel="noopener"}
 - [Flatrend](https://flatrend.pages.dev/){:target="_blank" rel="noopener"}
+- [pixel-QR](https://pixel-qr.pages.dev/){:target="_blank" rel="noopener"}
 - [Satisfy-games](https://satisfy-games.pages.dev/){:target="_blank" rel="noopener"}
 - [Commegresh](https://inthepiepline.github.io/commegresh/){:target="_blank" rel="noopener"}
 - [Polibyus](https://inthepiepline.github.io/polibyus/){:target="_blank" rel="noopener"}
