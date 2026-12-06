@@ -1,7 +1,7 @@
 {
-  "name": "Inthepiepline",
-  "short_name": "Inthepiepline",
-  "description": "Inthepiepline Official Site",
+  "name": "inthepiepline",
+  "short_name": "inthepiepline",
+  "description": "inthepiepline Official Site",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",

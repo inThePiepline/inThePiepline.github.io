@@ -1,6 +1,6 @@
 ---
 layout: home
-title: "Inthepiepline"
+title: "inthepiepline"
 description: ""
 ---
 
