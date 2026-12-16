@@ -17,6 +17,6 @@ description: ""
 - [Polibyus](https://inthepiepline.github.io/polibyus/){:target="_blank" rel="noopener"}
 
 <!--
-- [Zipangeath](https://inthepiepline.github.io/zipangeath/){:target="_blank" rel="noopener"}
+- [Zipangea](https://inthepiepline.github.io/zipangea/){:target="_blank" rel="noopener"}
 - [Lintism](https://inthepiepline.github.io/lintism/){:target="_blank" rel="noopener"}
 -->
